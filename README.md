@@ -20,7 +20,7 @@
 
 - 🎓 Pursuing a **BS in Data Science and Applications** at **IIT Madras**
 - 🏆 Finished **Rank 19 / 2632 (Top 1%)** in the Cinema Audience Forecasting Challenge
-- 🤖 I build **end-to-end ML pipelines** — from EDA and feature engineering to tuning and ensembling
+- 🤖 I build **end-to-end ML pipelines**, from EDA and feature engineering through tuning and ensembling
 - 📈 Most at home with **time-series forecasting**, **gradient boosting**, and a clean, honest EDA
 - 🌱 Currently deepening **deep learning** and sharpening my **Kaggle** craft
 - 💬 Ask me about regression, boosting models, or building forecasts that respect time
@@ -104,4 +104,4 @@
 
 ---
 
-<p align="center"><i>Driven by curiosity, powered by data — building models that decide, not just predict.</i></p>
+<p align="center"><i>Driven by curiosity, powered by data. Building models that decide, not just predict.</i></p>
