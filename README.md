@@ -94,7 +94,7 @@
   <a href="https://medium.com/@sakshiagarrwal42">
     <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="medium" />
   </a>
-  <a href="KAGGLE_URL">
+  <a href="https://www.kaggle.com/whiskermuse423">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="kaggle" />
   </a>
   <a href="mailto:23f1001080@ds.study.iitm.ac.in">
