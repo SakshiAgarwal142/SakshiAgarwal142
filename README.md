@@ -1,12 +1,12 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=200&section=header&text=Sakshi%20Agarwal&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Predictive%20Modeling&descSize=18&descAlignY=58&animation=fadeIn" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=200&section=header&text=Sakshi%20Agarwal&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Data%20Analysis%20%7C%20Building%20with%20Data&descSize=18&descAlignY=58&animation=fadeIn" alt="banner" />
 </p>
 
 <!-- Typing subtitle -->
 <p align="center">
   <a href="https://github.com/SakshiAgarwal142">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Data+Science+Undergraduate+%40+IIT+Madras;Machine+Learning+%26+Forecasting+Enthusiast;Kaggle+Competitor+%7C+Rank+19%2F2632+%7C+Top+1%25" alt="typing" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Data+Science+student+%40+IIT+Madras;I+like+making+sense+of+messy+data;Kaggle+competitor+%7C+Rank+19%2F2632" alt="typing" />
   </a>
 </p>
 
@@ -16,36 +16,35 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
-- 🎓 Pursuing a **BS in Data Science and Applications** at **IIT Madras**
-- 🏆 Finished **Rank 19 / 2632 (Top 1%)** in the Cinema Audience Forecasting Challenge
-- 🤖 I build **end-to-end ML pipelines**, from EDA and feature engineering through tuning and ensembling
-- 📈 Most at home with **time-series forecasting**, **gradient boosting**, and a clean, honest EDA
-- 🌱 Currently deepening **deep learning** and sharpening my **Kaggle** craft
-- 💬 Ask me about regression, boosting models, or building forecasts that respect time
+- Pursuing a **BS in Data Science and Applications** at **IIT Madras**
+- Placed **Rank 19 of 2632 (Top 1%)** in the Cinema Audience Forecasting Challenge
+- I like the analysis side of data: exploring it, finding what matters, and explaining it simply
+- Comfortable taking a data project end to end, from cleaning and EDA to a working model
+- Growing toward data analysis and applied, business-focused work
 
 ---
 
-### 🧠 Areas of Focus
+### What I Work On
 
 | | |
 |---|---|
-| **Machine Learning & Predictive Modeling** | Regression, gradient boosting, hyperparameter tuning, model ensembling |
-| **Time-Series Forecasting** | Lag and trend features, seasonality, time-aware validation |
-| **Data Analysis & Visualization** | Exploratory analysis that turns raw data into decisions |
-| **Feature Engineering** | Target encoding, interaction features, leakage-safe pipelines |
+| **Data Analysis & Visualization** | Exploring data and turning it into clear, usable findings |
+| **Practical Machine Learning** | Regression and gradient boosting applied to real problems |
+| **Feature Engineering** | Building useful features and keeping pipelines clean and honest |
+| **Working with AI Tools** | Using tools like Claude to build and ship things faster |
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Machine Learning & Data Science**
+**Data Science and Machine Learning**
 
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -58,7 +57,7 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
 
-**Tools & Platforms**
+**Tools and Platforms**
 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -68,7 +67,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=SakshiAgarwal142&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="stats" />
@@ -85,7 +84,7 @@
 
 ---
 
-### 🤝 Connect with Me
+### Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sakshi-agarwal-299886277/">
@@ -107,4 +106,4 @@
 
 ---
 
-<p align="center"><i>Driven by curiosity, powered by data. Building models that decide, not just predict.</i></p>
+<p align="center"><i>Data Science student at IIT Madras. I like making sense of messy data.</i></p>
