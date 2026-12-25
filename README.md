@@ -88,8 +88,11 @@
 ### 🤝 Connect with Me
 
 <p align="center">
-  <a href="LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/sakshi-agarwal-299886277/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
+  </a>
+  <a href="https://medium.com/@sakshiagarrwal42">
+    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="medium" />
   </a>
   <a href="KAGGLE_URL">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="kaggle" />
